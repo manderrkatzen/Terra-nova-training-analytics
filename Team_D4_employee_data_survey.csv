@@ -1,0 +1,201 @@
+EmployeeID,JobRole,LocationID,Tenure,FirstName,LastName,PayGrade,SupervisorID,Country,Email
+SURV0007,Warehouse Supervisor,SGP,13.7,XXX,XXX,XXX,XXX,Singapore,xxx@terranova.coffee
+SURV0011,Store Manager,NYC,12.1,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0015,Logistics Analyst,SGP,1.3,XXX,XXX,XXX,XXX,Singapore,xxx@terranova.coffee
+SURV0018,Trainer,SGP,8.0,XXX,XXX,XXX,XXX,Singapore,xxx@terranova.coffee
+SURV0021,Warehouse Supervisor,NYC,4.5,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0024,Barista,MEX,1.5,XXX,XXX,XXX,XXX,Mexico,xxx@terranova.coffee
+SURV0027,Warehouse Supervisor,SGP,8.7,XXX,XXX,XXX,XXX,Singapore,xxx@terranova.coffee
+SURV0029,Store Manager,WAW,9.5,XXX,XXX,XXX,XXX,Poland,xxx@terranova.coffee
+SURV0031,Warehouse Supervisor,TOR,2.2,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0032,Store Manager,TOR,13.7,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0033,Store Manager,TOR,4.9,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0034,Barista,TOR,12.8,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0036,Store Manager,MEX,6.1,XXX,XXX,XXX,XXX,Mexico,xxx@terranova.coffee
+SURV0038,Store Manager,WAW,8.7,XXX,XXX,XXX,XXX,Poland,xxx@terranova.coffee
+SURV0040,Warehouse Supervisor,TOR,7.2,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0041,Warehouse Supervisor,TOR,11.1,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0042,Logistics Analyst,TOR,11.3,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0043,Warehouse Supervisor,NYC,10.9,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0047,Store Manager,TOR,2.1,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0049,Logistics Analyst,LON,12.9,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0051,Warehouse Supervisor,TOR,7.0,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0053,Logistics Analyst,MEX,11.4,XXX,XXX,XXX,XXX,Mexico,xxx@terranova.coffee
+SURV0054,Barista,WAW,6.9,XXX,XXX,XXX,XXX,Poland,xxx@terranova.coffee
+SURV0058,Barista,TOR,0.8,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0060,Trainer,WAW,0.0,XXX,XXX,XXX,XXX,Poland,xxx@terranova.coffee
+SURV0061,Store Manager,NYC,3.4,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0064,Warehouse Supervisor,SGP,2.8,XXX,XXX,XXX,XXX,Singapore,xxx@terranova.coffee
+SURV0068,Barista,LON,1.1,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0071,Barista,LON,1.2,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0075,Barista,TOR,6.7,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0077,Warehouse Supervisor,TOR,10.3,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0081,Warehouse Supervisor,MEX,4.3,XXX,XXX,XXX,XXX,Mexico,xxx@terranova.coffee
+SURV0085,Logistics Analyst,LON,9.8,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0088,Trainer,LON,8.0,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0092,Barista,LON,10.1,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0095,Barista,LON,13.9,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0098,Trainer,NYC,13.9,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0099,Logistics Analyst,WAW,1.8,XXX,XXX,XXX,XXX,Poland,xxx@terranova.coffee
+SURV0102,Logistics Analyst,LON,9.3,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0104,Warehouse Supervisor,NYC,3.2,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0106,Barista,SGP,10.8,XXX,XXX,XXX,XXX,Singapore,xxx@terranova.coffee
+SURV0108,Store Manager,TOR,8.5,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0110,Barista,NYC,11.4,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0112,Store Manager,NYC,2.9,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0114,Warehouse Supervisor,NYC,0.8,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0115,Store Manager,TOR,7.4,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0119,Barista,LON,6.5,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0123,Store Manager,LON,12.1,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0127,Store Manager,LON,6.1,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0129,Trainer,NYC,14.4,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0130,Trainer,NYC,9.1,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0131,Barista,WAW,7.0,XXX,XXX,XXX,XXX,Poland,xxx@terranova.coffee
+SURV0133,Trainer,LON,3.1,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0136,Barista,SGP,8.0,XXX,XXX,XXX,XXX,Singapore,xxx@terranova.coffee
+SURV0138,Warehouse Supervisor,SGP,3.8,XXX,XXX,XXX,XXX,Singapore,xxx@terranova.coffee
+SURV0142,Warehouse Supervisor,NYC,13.8,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0146,Barista,TOR,6.8,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0147,Warehouse Supervisor,LON,4.6,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0148,Barista,SGP,3.2,XXX,XXX,XXX,XXX,Singapore,xxx@terranova.coffee
+SURV0152,Barista,NYC,6.5,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0154,Barista,LON,4.6,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0155,Trainer,NYC,14.6,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0159,Trainer,WAW,11.1,XXX,XXX,XXX,XXX,Poland,xxx@terranova.coffee
+SURV0161,Barista,TOR,1.0,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0164,Logistics Analyst,NYC,1.0,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0166,Logistics Analyst,TOR,12.3,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0170,Trainer,NYC,8.3,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0172,Warehouse Supervisor,WAW,5.2,XXX,XXX,XXX,XXX,Poland,xxx@terranova.coffee
+SURV0175,Barista,NYC,12.3,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0179,Warehouse Supervisor,MEX,12.7,XXX,XXX,XXX,XXX,Mexico,xxx@terranova.coffee
+SURV0182,Barista,WAW,8.9,XXX,XXX,XXX,XXX,Poland,xxx@terranova.coffee
+SURV0183,Store Manager,MEX,7.8,XXX,XXX,XXX,XXX,Mexico,xxx@terranova.coffee
+SURV0187,Trainer,LON,10.6,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0191,Trainer,WAW,9.0,XXX,XXX,XXX,XXX,Poland,xxx@terranova.coffee
+SURV0193,Logistics Analyst,MEX,8.7,XXX,XXX,XXX,XXX,Mexico,xxx@terranova.coffee
+SURV0196,Warehouse Supervisor,MEX,5.8,XXX,XXX,XXX,XXX,Mexico,xxx@terranova.coffee
+SURV0200,Warehouse Supervisor,MEX,11.2,XXX,XXX,XXX,XXX,Mexico,xxx@terranova.coffee
+SURV0203,Trainer,NYC,7.2,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0205,Store Manager,LON,12.1,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0206,Logistics Analyst,WAW,8.0,XXX,XXX,XXX,XXX,Poland,xxx@terranova.coffee
+SURV0209,Barista,TOR,11.3,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0213,Store Manager,NYC,7.4,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0216,Barista,NYC,1.3,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0219,Warehouse Supervisor,SGP,11.0,XXX,XXX,XXX,XXX,Singapore,xxx@terranova.coffee
+SURV0221,Barista,LON,5.7,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0223,Warehouse Supervisor,SGP,14.0,XXX,XXX,XXX,XXX,Singapore,xxx@terranova.coffee
+SURV0224,Logistics Analyst,WAW,9.4,XXX,XXX,XXX,XXX,Poland,xxx@terranova.coffee
+SURV0228,Store Manager,LON,6.2,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0231,Warehouse Supervisor,SGP,12.8,XXX,XXX,XXX,XXX,Singapore,xxx@terranova.coffee
+SURV0233,Store Manager,LON,13.0,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0236,Warehouse Supervisor,MEX,13.3,XXX,XXX,XXX,XXX,Mexico,xxx@terranova.coffee
+SURV0239,Logistics Analyst,TOR,4.0,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0241,Barista,NYC,4.5,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0245,Barista,TOR,4.1,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0246,Warehouse Supervisor,NYC,8.3,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0248,Logistics Analyst,MEX,2.5,XXX,XXX,XXX,XXX,Mexico,xxx@terranova.coffee
+SURV0251,Barista,NYC,1.8,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0252,Barista,SGP,14.7,XXX,XXX,XXX,XXX,Singapore,xxx@terranova.coffee
+SURV0255,Warehouse Supervisor,MEX,6.4,XXX,XXX,XXX,XXX,Mexico,xxx@terranova.coffee
+SURV0258,Trainer,TOR,0.2,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0260,Logistics Analyst,MEX,0.7,XXX,XXX,XXX,XXX,Mexico,xxx@terranova.coffee
+SURV0263,Store Manager,TOR,1.4,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0264,Store Manager,WAW,2.2,XXX,XXX,XXX,XXX,Poland,xxx@terranova.coffee
+SURV0266,Logistics Analyst,LON,3.4,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0269,Warehouse Supervisor,MEX,4.1,XXX,XXX,XXX,XXX,Mexico,xxx@terranova.coffee
+SURV0272,Trainer,TOR,10.5,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0273,Warehouse Supervisor,NYC,9.9,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0275,Trainer,LON,5.1,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0278,Barista,TOR,5.1,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0280,Logistics Analyst,LON,8.5,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0283,Logistics Analyst,TOR,6.6,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0287,Trainer,LON,13.2,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0288,Store Manager,MEX,8.7,XXX,XXX,XXX,XXX,Mexico,xxx@terranova.coffee
+SURV0290,Logistics Analyst,WAW,12.6,XXX,XXX,XXX,XXX,Poland,xxx@terranova.coffee
+SURV0294,Trainer,TOR,4.7,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0297,Barista,LON,5.8,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0300,Barista,WAW,4.4,XXX,XXX,XXX,XXX,Poland,xxx@terranova.coffee
+SURV0304,Logistics Analyst,SGP,1.8,XXX,XXX,XXX,XXX,Singapore,xxx@terranova.coffee
+SURV0308,Warehouse Supervisor,NYC,11.7,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0311,Logistics Analyst,LON,3.3,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0315,Trainer,MEX,2.7,XXX,XXX,XXX,XXX,Mexico,xxx@terranova.coffee
+SURV0318,Store Manager,LON,13.0,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0320,Warehouse Supervisor,NYC,14.4,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0323,Warehouse Supervisor,WAW,4.3,XXX,XXX,XXX,XXX,Poland,xxx@terranova.coffee
+SURV0324,Trainer,TOR,4.2,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0325,Store Manager,TOR,13.7,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0329,Warehouse Supervisor,NYC,13.8,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0331,Barista,NYC,8.7,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0333,Warehouse Supervisor,WAW,4.9,XXX,XXX,XXX,XXX,Poland,xxx@terranova.coffee
+SURV0334,Barista,TOR,1.1,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0335,Barista,WAW,0.1,XXX,XXX,XXX,XXX,Poland,xxx@terranova.coffee
+SURV0336,Store Manager,TOR,1.6,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0339,Store Manager,SGP,12.3,XXX,XXX,XXX,XXX,Singapore,xxx@terranova.coffee
+SURV0340,Warehouse Supervisor,SGP,4.2,XXX,XXX,XXX,XXX,Singapore,xxx@terranova.coffee
+SURV0341,Logistics Analyst,TOR,7.2,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0344,Logistics Analyst,MEX,10.7,XXX,XXX,XXX,XXX,Mexico,xxx@terranova.coffee
+SURV0347,Store Manager,MEX,13.4,XXX,XXX,XXX,XXX,Mexico,xxx@terranova.coffee
+SURV0349,Store Manager,WAW,5.1,XXX,XXX,XXX,XXX,Poland,xxx@terranova.coffee
+SURV0352,Barista,TOR,8.5,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0353,Logistics Analyst,WAW,5.2,XXX,XXX,XXX,XXX,Poland,xxx@terranova.coffee
+SURV0356,Store Manager,TOR,3.5,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0359,Store Manager,LON,7.4,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0363,Logistics Analyst,LON,6.5,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0367,Barista,LON,14.5,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0368,Barista,TOR,5.9,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0369,Logistics Analyst,NYC,3.3,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0372,Barista,SGP,2.9,XXX,XXX,XXX,XXX,Singapore,xxx@terranova.coffee
+SURV0375,Logistics Analyst,LON,9.5,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0377,Logistics Analyst,WAW,1.9,XXX,XXX,XXX,XXX,Poland,xxx@terranova.coffee
+SURV0380,Barista,TOR,6.2,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0384,Logistics Analyst,TOR,14.1,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0385,Logistics Analyst,TOR,11.9,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0388,Logistics Analyst,NYC,4.1,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0391,Barista,WAW,5.1,XXX,XXX,XXX,XXX,Poland,xxx@terranova.coffee
+SURV0394,Warehouse Supervisor,LON,5.3,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0398,Store Manager,LON,7.2,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0401,Warehouse Supervisor,SGP,9.5,XXX,XXX,XXX,XXX,Singapore,xxx@terranova.coffee
+SURV0403,Warehouse Supervisor,SGP,5.3,XXX,XXX,XXX,XXX,Singapore,xxx@terranova.coffee
+SURV0405,Logistics Analyst,MEX,1.5,XXX,XXX,XXX,XXX,Mexico,xxx@terranova.coffee
+SURV0409,Store Manager,TOR,0.0,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0412,Warehouse Supervisor,SGP,5.7,XXX,XXX,XXX,XXX,Singapore,xxx@terranova.coffee
+SURV0413,Store Manager,MEX,7.4,XXX,XXX,XXX,XXX,Mexico,xxx@terranova.coffee
+SURV0416,Warehouse Supervisor,SGP,11.3,XXX,XXX,XXX,XXX,Singapore,xxx@terranova.coffee
+SURV0417,Barista,SGP,12.7,XXX,XXX,XXX,XXX,Singapore,xxx@terranova.coffee
+SURV0418,Logistics Analyst,WAW,10.6,XXX,XXX,XXX,XXX,Poland,xxx@terranova.coffee
+SURV0420,Logistics Analyst,WAW,13.3,XXX,XXX,XXX,XXX,Poland,xxx@terranova.coffee
+SURV0422,Warehouse Supervisor,MEX,11.2,XXX,XXX,XXX,XXX,Mexico,xxx@terranova.coffee
+SURV0426,Warehouse Supervisor,NYC,1.1,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0429,Warehouse Supervisor,NYC,2.5,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0430,Trainer,LON,10.6,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0433,Warehouse Supervisor,MEX,14.2,XXX,XXX,XXX,XXX,Mexico,xxx@terranova.coffee
+SURV0437,Barista,NYC,6.9,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0439,Barista,TOR,4.2,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0442,Logistics Analyst,WAW,4.5,XXX,XXX,XXX,XXX,Poland,xxx@terranova.coffee
+SURV0443,Warehouse Supervisor,NYC,5.3,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0447,Store Manager,TOR,13.8,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0450,Barista,LON,3.0,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0453,Trainer,SGP,4.0,XXX,XXX,XXX,XXX,Singapore,xxx@terranova.coffee
+SURV0454,Warehouse Supervisor,MEX,10.0,XXX,XXX,XXX,XXX,Mexico,xxx@terranova.coffee
+SURV0456,Barista,NYC,8.6,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0460,Barista,SGP,0.4,XXX,XXX,XXX,XXX,Singapore,xxx@terranova.coffee
+SURV0461,Trainer,WAW,2.2,XXX,XXX,XXX,XXX,Poland,xxx@terranova.coffee
+SURV0463,Store Manager,TOR,5.0,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0466,Warehouse Supervisor,MEX,0.6,XXX,XXX,XXX,XXX,Mexico,xxx@terranova.coffee
+SURV0469,Logistics Analyst,LON,3.6,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0472,Store Manager,MEX,14.6,XXX,XXX,XXX,XXX,Mexico,xxx@terranova.coffee
+SURV0476,Warehouse Supervisor,SGP,11.1,XXX,XXX,XXX,XXX,Singapore,xxx@terranova.coffee
+SURV0478,Trainer,TOR,3.0,XXX,XXX,XXX,XXX,Canada,xxx@terranova.coffee
+SURV0479,Trainer,SGP,9.3,XXX,XXX,XXX,XXX,Singapore,xxx@terranova.coffee
+SURV0482,Logistics Analyst,LON,1.8,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0483,Trainer,NYC,13.1,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0487,Barista,LON,4.4,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0489,Barista,LON,3.5,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0490,Store Manager,NYC,11.4,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0493,Logistics Analyst,LON,12.5,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
+SURV0495,Logistics Analyst,WAW,7.8,XXX,XXX,XXX,XXX,Poland,xxx@terranova.coffee
+SURV0497,Warehouse Supervisor,SGP,10.8,XXX,XXX,XXX,XXX,Singapore,xxx@terranova.coffee
+SURV0499,Logistics Analyst,MEX,11.7,XXX,XXX,XXX,XXX,Mexico,xxx@terranova.coffee
+SURV0501,Warehouse Supervisor,NYC,14.7,XXX,XXX,XXX,XXX,United States,xxx@terranova.coffee
+SURV0504,Barista,LON,4.3,XXX,XXX,XXX,XXX,United Kingdom,xxx@terranova.coffee
