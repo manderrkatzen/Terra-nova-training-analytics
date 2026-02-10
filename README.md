@@ -1,2 +1,3 @@
 # Terra-nova-training-analytics
-[![Video Thumbnail](https://img.youtube.com/ueN4r4t0Fs4)](https://www.youtube.com/ueN4r4t0Fs4)
+
+[![Video Title](https://img.youtube.com/vi/ueN4r4t0Fs4/0.jpg)](https://www.youtube.com/watch?v=ueN4r4t0Fs4)
