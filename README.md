@@ -13,8 +13,6 @@ The project was completed collaboratively. My primary responsibility was the end
 ## Presentation Overview
 
 **Final Team Presentation**  
-[Insert presentation link here]
-
 The presentation provides a business-facing summary of the problem context, segmentation results, and managerial recommendations. The analytical foundation underlying the insights presented in the deck, including all modeling decisions and intermediate results, is developed and documented in this repository.
 
 ---
